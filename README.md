@@ -11,40 +11,15 @@
   Faço sites do desenho da tela até o código, e também edito vídeo.
 </p>
 
-<p><img src="img/faixa-projetos.png" width="100%" alt="Projetos"></p>
+<p><img src="img/livro-topo.webp" width="100%" align="top" alt="Minha estante de projetos"><a href="https://github.com/rhay-pires/lume"><img src="img/livro-lume.webp" width="50%" align="top" alt="Livro Lume: loja de skincare fictícia, com quiz de pele, sacola e checkout simulado."></a><a href="https://github.com/rhay-pires/ingles-de-reuniao"><img src="img/livro-ingles.webp" width="50%" align="top" alt="Livro Inglês de Reunião: página de um curso online fictício, com aula de teste e versão em inglês."></a><a href="https://github.com/rhay-pires/assistente-de-estagio"><img src="img/livro-estagio.webp" width="50%" align="top" alt="Livro Prime: compara o currículo com a vaga e tira os dados pessoais antes da IA. Feito em grupo."></a><a href="https://github.com/rhay-pires/anamnese-clinica"><img src="img/livro-anamnese.webp" width="50%" align="top" alt="Livro Anamnese Clínica: organiza o que o paciente conta antes da consulta. Feito em grupo."></a><a href="https://github.com/rhay-pires/faculdade_ouvidoria"><img src="img/livro-ouvidoria.webp" width="50%" align="top" alt="Livro Ouvidoria acadêmica: a pessoa registra uma manifestação e acompanha pelo protocolo."></a><a href="https://github.com/rhay-pires/lince"><img src="img/livro-lince.webp" width="50%" align="top" alt="Livro Lince Delivery: teste técnico de uma vaga júnior: regras de frete e cupom, com 10 testes. Feito em dupla."></a></p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/rhay-pires/lume"><img src="img/card-lume.webp" width="100%" alt="Telas da loja Lume"></a>
-      <h3>Lume</h3>
-      <p>Loja de skincare fictícia, com quiz de pele, sacola e checkout simulado.</p>
-      <p><a href="https://rhay-pires.github.io/lume/">abrir o site</a> · <a href="https://github.com/rhay-pires/lume">ver o código</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/rhay-pires/ingles-de-reuniao"><img src="img/card-ingles.webp" width="100%" alt="Telas do Inglês de Reunião"></a>
-      <h3>Inglês de Reunião</h3>
-      <p>Página de um curso online fictício, com aula de teste e versão em inglês.</p>
-      <p><a href="https://rhay-pires.github.io/ingles-de-reuniao/">abrir o site</a> · <a href="https://github.com/rhay-pires/ingles-de-reuniao">ver o código</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/rhay-pires/faculdade_ouvidoria"><img src="img/card-ouvidoria.webp" width="100%" alt="Telas da ouvidoria acadêmica"></a>
-      <h3>Ouvidoria acadêmica</h3>
-      <p>A pessoa registra uma manifestação e acompanha pelo protocolo. React, PHP e MySQL.</p>
-      <p><a href="https://faculdade-ouvidoria.infinityfreeapp.com">abrir o site</a> · <a href="https://github.com/rhay-pires/faculdade_ouvidoria">ver o código</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/rhay-pires/lince"><img src="img/card-lince.webp" width="100%" alt="Telas do Lince Delivery"></a>
-      <h3>Lince Delivery</h3>
-      <p>Teste técnico de uma vaga júnior: regras de frete e cupom com 10 testes. Feito em dupla.</p>
-      <p><a href="https://rhay-pires.github.io/lince/">abrir o site</a> · <a href="https://github.com/rhay-pires/lince">ver o código</a></p>
-    </td>
-  </tr>
-</table>
+- **Lume**: loja de skincare fictícia, com quiz de pele, sacola e checkout simulado. [abrir o site](https://rhay-pires.github.io/lume/) · [ver o código](https://github.com/rhay-pires/lume)
+- **Inglês de Reunião**: página de um curso online fictício, com aula de teste e versão em inglês. [abrir o site](https://rhay-pires.github.io/ingles-de-reuniao/) · [ver o código](https://github.com/rhay-pires/ingles-de-reuniao)
+- **Prime**: compara o currículo com a vaga e tira os dados pessoais antes da IA. Feito em grupo. [ver o código](https://github.com/rhay-pires/assistente-de-estagio)
+- **Anamnese Clínica**: organiza o que o paciente conta antes da consulta. Feito em grupo. [ver o código](https://github.com/rhay-pires/anamnese-clinica)
+- **Ouvidoria acadêmica**: a pessoa registra uma manifestação e acompanha pelo protocolo. [abrir o site](https://faculdade-ouvidoria.infinityfreeapp.com) · [ver o código](https://github.com/rhay-pires/faculdade_ouvidoria)
+- **Lince Delivery**: teste técnico de uma vaga júnior: regras de frete e cupom, com 10 testes. Feito em dupla. [abrir o site](https://rhay-pires.github.io/lince/) · [ver o código](https://github.com/rhay-pires/lince)
 
-<p><a href="https://github.com/rhay-pires/olho-na-cidade-rhayanne"><img src="img/olho-na-cidade.png" width="100%" alt="Olho na Cidade, em construção: você manda a foto de um buraco ou de um poste apagado, a IA classifica o problema e o chamado aparece num painel"></a></p>
 
 <p><img src="img/faixa-ferramentas.png" width="100%" alt="Ferramentas"></p>
 
