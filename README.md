@@ -1,4 +1,4 @@
-<p><img src="img/capa.webp" width="100%" alt="Tecnologia, edição de vídeo e design"></p>
+<p><img src="img/capa.webp" width="100%" alt="Programadora, editora de vídeo e social media"></p>
 
 <p align="center">
   <a href="https://rhay-pires.github.io/portfolio/"><img src="img/botao-portfolio.png" height="40" alt="Portfólio"></a>
@@ -25,6 +25,4 @@
 
 <p><img src="img/faixa-ferramentas.png" width="100%" alt="Ferramentas"></p>
 
-<p><img src="img/ferramentas.webp" width="100%" alt="HTML, CSS, JavaScript, React, PHP, MySQL, Python, Git, CapCut e Canva"></p>
-
-<p align="center">Também: TypeScript, Next.js, Tailwind, Node.js, PostgreSQL, Supabase, Firebase, FFmpeg, Remotion e Photoshop.</p>
+<p><img src="img/ferramentas.webp" width="100%" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Canvas, Design responsivo, Node.js, PHP, Python, APIs REST, SQL, PostgreSQL, MySQL, Supabase, Firebase, Drizzle ORM, CRUD, Autenticação, Integração com IA, Git, GitHub, Vitest, Testes unitários, GitHub Pages, CapCut, Hyperframes, Remotion, FFmpeg, Canva, Photoshop, ChatGPT, Claude, Claude Code, Gemini e Google Flow"></p>
