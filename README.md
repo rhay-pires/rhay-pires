@@ -1,6 +1,8 @@
 <p><img src="img/capa.webp" width="100%" alt="Tecnologia, edição de vídeo e design"></p>
 
 <p align="center">
+  <a href="https://rhay-pires.github.io/portfolio/"><img src="img/botao-portfolio.png" height="40" alt="Portfólio"></a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/rhayanne-victoria/"><img src="img/botao-linkedin.png" height="40" alt="LinkedIn"></a>
   &nbsp;
   <a href="mailto:toria.contato@outlook.com"><img src="img/botao-email.png" height="40" alt="E-mail"></a>
@@ -24,3 +26,5 @@
 <p><img src="img/faixa-ferramentas.png" width="100%" alt="Ferramentas"></p>
 
 <p><img src="img/ferramentas.webp" width="100%" alt="HTML, CSS, JavaScript, React, PHP, MySQL, Python, Git, CapCut e Canva"></p>
+
+<p align="center">Também: TypeScript, Next.js, Tailwind, Node.js, PostgreSQL, Supabase, Firebase, FFmpeg, Remotion e Photoshop.</p>
