@@ -1,4 +1,4 @@
-<p><img src="img/capa.webp" width="100%" alt="Programadora, editora de vídeo e social media"></p>
+<p><img src="img/capa-andando.webp" width="100%" alt="Programadora, editora de vídeo e social media"></p>
 
 <p align="center">
   <a href="https://rhay-pires.github.io/portfolio/"><img src="img/botao-portfolio.png" height="40" alt="Portfólio"></a>
